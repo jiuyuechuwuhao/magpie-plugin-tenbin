@@ -1,5 +1,15 @@
 # magpie-plugin-tenbin
 
+**[English]** Turn your GMO Tenbin AI (tenbin.ai) plan into a magpie provider. 53 models (Claude / GPT / Gemini / Grok / Kimi / Perplexity…), tiered labels by credit cost (free / 1 / 4 / 25 / 40), live credit sync, one browser sign-in. Architecture: "browser as backend" — a resident Chrome drives the real web UI, so Cloudflare Turnstile is handled by the site itself, no token reverse-engineering to maintain.
+
+> Requires: macOS + Google Chrome + a GMO Tenbin AI account (Free plan works). ⚠️ GMO announces the personal Free/Lite plan ends 2027-02-12.
+
+**安装 / Install：**
+
+```bash
+magpie plugin add github:jiuyuechuwuhao/magpie-plugin-tenbin
+```
+
 GMO天秤AI（tenbin.ai）→ magpie 本地网关的供应商插件。**路线 A「浏览器即后端」**：
 插件（Bun 宿主）spawn 一个常驻系统 Chrome 的守护进程（daemon.mjs，Node + playwright-core），
 发送动作直接驱动 tenbin 网页版 UI——让前端自己完成 Cloudflare Turnstile → 换执行令牌 → 提交
@@ -21,6 +31,10 @@ agent → magpie 网关(127.0.0.1:3425) → 本插件(loader)
 ## 使用
 
 ```bash
+# 方式一：GitHub 安装（其他用户）
+magpie plugin add github:jiuyuechuwuhao/magpie-plugin-tenbin
+
+# 方式二：本地文件夹（开发者）
 magpie plugin add ~/Tools/magpie-plugin-tenbin   # 文件夹就地加载
 magpie plugin login tenbin                        # daemon 弹 Chrome，登录一次
 # 之后 agent 里用 tenbin/<内部模型ID>，如 tenbin/OpenAIgpt6Luna

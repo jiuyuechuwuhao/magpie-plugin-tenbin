@@ -1,7 +1,7 @@
 {
   "name": "opencode-tenbin-auth",
   "version": "0.1.0",
-  "description": "OpenCode provider plugin: GMO Tenbin AI (天秤AI)",
+  "description": "GMO Tenbin AI (tenbin.ai) provider plugin for magpie — browser-as-backend, one sign-in, 50+ models",
   "type": "module",
   "main": "./index.mjs",
   "files": [
@@ -20,9 +20,21 @@
   "magpie": {
     "name": "GMO天秤AI",
     "maxConcurrency": 2,
-    "icon": "https://tenbin.ai/lp-assets/favicon.png"
+    "icon": "https://tenbin.ai/lp-assets/favicon.png",
+    "summary": {
+      "en": "Use your GMO Tenbin AI (tenbin.ai) plan in magpie. 53 models incl. Claude/GPT/Gemini/Grok, browser-as-backend.",
+      "zh": "把你的 GMO天秤AI 套餐接入 magpie：53 个模型（Claude/GPT/Gemini/Grok 等），浏览器即后端，登录一次即可用。"
+    }
   },
   "dependencies": {
     "playwright-core": "^1.66.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jiuyuechuwuhao/magpie-plugin-tenbin.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jiuyuechuwuhao/magpie-plugin-tenbin/issues"
+  },
+  "homepage": "https://github.com/jiuyuechuwuhao/magpie-plugin-tenbin#readme"
 }
