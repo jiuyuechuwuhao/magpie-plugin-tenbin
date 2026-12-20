@@ -1,0 +1,28 @@
+{
+  "name": "opencode-tenbin-auth",
+  "version": "0.1.0",
+  "description": "OpenCode provider plugin: GMO Tenbin AI (天秤AI)",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md"
+  ],
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "magpie",
+    "magpie-plugin",
+    "tenbin",
+    "gmo"
+  ],
+  "license": "MIT",
+  "magpie": {
+    "name": "GMO天秤AI",
+    "maxConcurrency": 2,
+    "icon": "https://tenbin.ai/lp-assets/favicon.png"
+  },
+  "dependencies": {
+    "playwright-core": "^1.66.1"
+  }
+}
